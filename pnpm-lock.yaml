@@ -34,14 +34,14 @@ importers:
         specifier: 0.18.0
         version: 0.18.0
       '@orpc/client':
-        specifier: 1.17.2
-        version: 1.17.2
+        specifier: 1.17.3
+        version: 1.17.3
       '@orpc/server':
-        specifier: 1.17.2
-        version: 1.17.2(crossws@0.4.9(srvx@0.11.22))(ws@8.21.1)
+        specifier: 1.17.3
+        version: 1.17.3(crossws@0.4.9(srvx@0.11.22))(ws@8.21.1)
       '@orpc/tanstack-query':
-        specifier: 1.17.2
-        version: 1.17.2(@orpc/client@1.17.2)(@tanstack/query-core@5.108.4)
+        specifier: 1.17.3
+        version: 1.17.3(@orpc/client@1.17.3)(@tanstack/query-core@5.108.4)
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(@typescript/typescript6@6.0.2)(zod@4.6.7)
@@ -1351,17 +1351,17 @@ packages:
   '@open-draft/until@2.1.0':
     resolution: {integrity: sha512-U69T3ItWHvLwGg5eJ0n3I62nWuE6ilHlmz7zM0npLBRvPRd7e6NYmg54vvRtP5mZG7kZqZCFVdsTWo7BPtBujg==}
 
-  '@orpc/client@1.17.2':
-    resolution: {integrity: sha512-PX8E7ifQewrsHOtllePsxKV4VPNitGd8hnGOw9QReXtBW5azuj6KC6YMCYNxHspP8QVozTi+YNPCToKF9Gnmtw==}
+  '@orpc/client@1.17.3':
+    resolution: {integrity: sha512-6vGRv0f+fXoSxOg0vDtHcYzpHJKgifHN0ftwKx47FY6xxfWbMJBYj9EUJ2dYWI6FAbLIzvLZ8G/8MDawJ0Usiw==}
 
-  '@orpc/contract@1.17.2':
-    resolution: {integrity: sha512-ph5KhbHGeBsg1xsES3FmAsX/oc8rdeUqeM4GqMqXzJC0aH9QZERUa5S6smelYvzVljXTzGnD49dbo5dK/DgBow==}
+  '@orpc/contract@1.17.3':
+    resolution: {integrity: sha512-NVahBy1pnzJLSr+ZMh4kkgUvzr2mtYnxO2pN/nyB4bVhb5t07EoxUfKK3mVZhCRhs2Z4ZcUtUCl7b/nYSHG+mA==}
 
-  '@orpc/interop@1.17.2':
-    resolution: {integrity: sha512-gJaJ53ySkUHL8UZmJouOWmX/jN8F8jSmHYQnszHFks03Da91/QJO9Muv8pkymDibsdv1tYmQfeC7BIR0engRdg==}
+  '@orpc/interop@1.17.3':
+    resolution: {integrity: sha512-96imTWU5/bCmLJtK4cdJ0k7i9ZHGu4tX/yWAOhNG6m+LKGqUUUQGif6s0X1+xob57ZVfcMhLcgS947yLGWtvHw==}
 
-  '@orpc/server@1.17.2':
-    resolution: {integrity: sha512-WfRmrEAZudf8pjMHxtI2ueQhP3iYg2FplQpShyDHj7uHhcn/dZceyGX0QWDQ38JuWGxPGBeAGhJQcoP/u5dCuw==}
+  '@orpc/server@1.17.3':
+    resolution: {integrity: sha512-mIVI7kJ82Qv49m/Zf4sctaRn+mZaEVJf/IWbsGAszK3Oqek0jg+AKDV1g1uBVx2mFDJ2cmKcP1du1FRAqMmuQg==}
     peerDependencies:
       crossws: '>=0.3.4'
       ws: '>=8.18.1'
@@ -1371,41 +1371,41 @@ packages:
       ws:
         optional: true
 
-  '@orpc/shared@1.17.2':
-    resolution: {integrity: sha512-guyRuvEc5mc4MHzuVBd5Mba0+e/wBghQuFi2K3XPP4k3Zp8Y4PXe+zhgPRsQKctJrhCmUYwtJdhQSbUn+tAbrw==}
+  '@orpc/shared@1.17.3':
+    resolution: {integrity: sha512-vwWARrgFyaNkSNUfQL14np3GSMlfeaecbPsKhPo8diDfGo04aSuuznJeKGzim3w9FL0lS1cRjTsyO9KwlLJ6Kw==}
     peerDependencies:
       '@opentelemetry/api': '>=1.9.0'
     peerDependenciesMeta:
       '@opentelemetry/api':
         optional: true
 
-  '@orpc/standard-server-aws-lambda@1.17.2':
-    resolution: {integrity: sha512-G4gRI/+Xntj8qyqIPtv5/6Fhyk1kSFczZS/fmQrRQ9TaBB3mHS07dXJ+/guHOZNrF1Islo7e6iVMBwTgmA0jGg==}
+  '@orpc/standard-server-aws-lambda@1.17.3':
+    resolution: {integrity: sha512-O7REcSrANaLTspH2QSbj3YLZGknS/NlKvugHTBppalg1SSnrllJuUVmtJoWy9P7MMCnOPJh362giLjJ/KulXow==}
 
-  '@orpc/standard-server-fastify@1.17.2':
-    resolution: {integrity: sha512-XVj4pNfGDeRlrXY/ro58/LqQJGm1O+G5jhh8gLUB7HP1UhaLQITvwJfAXZ2b4ESJrYB2cGnGCx2iGR2bG5Arrg==}
+  '@orpc/standard-server-fastify@1.17.3':
+    resolution: {integrity: sha512-Un65odkfuHxyp9g8NLi1gbIAj2+QLHqpneZBt9yrQ91fwf6E/IiLxeoIfjBHyoMpQcHkG+LljzquLSmjy3AcwA==}
     peerDependencies:
       fastify: '>=5.6.1'
     peerDependenciesMeta:
       fastify:
         optional: true
 
-  '@orpc/standard-server-fetch@1.17.2':
-    resolution: {integrity: sha512-DW4nbg1wZ51Onf1NKo9Xc6FZNhqrsNFY7BnuIfw2zHJiUdBbazJL3BSAZ79m7Mq1dTFaaCb5cPEu1Y52F+ftqg==}
+  '@orpc/standard-server-fetch@1.17.3':
+    resolution: {integrity: sha512-WyA/FQIuHZKh3rAb0Vsy/xc12KTjmo7H63F+dwNyfrMEM6byWEfHm9Yh/w2ynOFP8GRnfUQrIKv5oKMWMJpvTA==}
 
-  '@orpc/standard-server-node@1.17.2':
-    resolution: {integrity: sha512-9x7STi6mmGLomLc5u5NZOmRUdvq6UFdm9PMb2ccdZeW17Ib2GNznNMNKaBnU2l3SAJ1+i5xonZfeLKwZ4MgrXQ==}
+  '@orpc/standard-server-node@1.17.3':
+    resolution: {integrity: sha512-1/oC1kgM+FQmQVTQmzhQ0wLCE/+QUuk7gEwhuLZdtLHTPOcuNY++39sS+9AWQj+/1jKzn+3EHmUjeQjcdw/YpQ==}
 
-  '@orpc/standard-server-peer@1.17.2':
-    resolution: {integrity: sha512-6RIAw8h6vS7ciC/mkcy8+KoExKKBL8RiKsol6qvP0KF7XXHhcxtFiBwIu6HlW4WQKsK6CCJlE29n1A2uRhDosA==}
+  '@orpc/standard-server-peer@1.17.3':
+    resolution: {integrity: sha512-Co7fI7XaOdZqcAAlbpPfMxiyWr7qRXY0wS/3bKZqi752R3IHpAjzqR0lo1ueOX8BGRgeFSnr8BUexJ9jw6VvZA==}
 
-  '@orpc/standard-server@1.17.2':
-    resolution: {integrity: sha512-oVLoURktchtjRJdtXos3ariUwkuxe21MBND4hK5ydvfUwjEJRkgfAkkpEbo7eU8mMnGS64VVL+m3Ksw84vvMDQ==}
+  '@orpc/standard-server@1.17.3':
+    resolution: {integrity: sha512-Tsi2+q0wliCRsZbwIlUjXkd9emscNisYESgXq7MNDHpni1NJLMMHFL+1HdIV3/EC1v6bMm3fG68GyWKzETi5TQ==}
 
-  '@orpc/tanstack-query@1.17.2':
-    resolution: {integrity: sha512-l3k7pDEEqF+qaRgChmc0l9GkZhyIKMfprz5aqhPHWRDpewbl9YiLAGl3Ut7J6F06FhOm3PP36L4KhhKGMjdQqQ==}
+  '@orpc/tanstack-query@1.17.3':
+    resolution: {integrity: sha512-Ob4IiDSZHsVkdmAUorhuUq1EuDHRNRaW969LTnBuZA5ext7No5bz244AfSjQIKa9BH1sgwAj9cw21CHMdJiGyw==}
     peerDependencies:
-      '@orpc/client': 1.17.2
+      '@orpc/client': 1.17.3
       '@tanstack/query-core': '>=5.80.2'
 
   '@oxc-parser/binding-android-arm-eabi@0.120.0':
@@ -6215,38 +6215,38 @@ snapshots:
 
   '@open-draft/until@2.1.0': {}
 
-  '@orpc/client@1.17.2':
+  '@orpc/client@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
-      '@orpc/standard-server-fetch': 1.17.2
-      '@orpc/standard-server-peer': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
+      '@orpc/standard-server-fetch': 1.17.3
+      '@orpc/standard-server-peer': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/contract@1.17.2':
+  '@orpc/contract@1.17.3':
     dependencies:
-      '@orpc/client': 1.17.2
-      '@orpc/shared': 1.17.2
+      '@orpc/client': 1.17.3
+      '@orpc/shared': 1.17.3
       '@standard-schema/spec': 1.1.0
       openapi-types: 12.1.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/interop@1.17.2': {}
+  '@orpc/interop@1.17.3': {}
 
-  '@orpc/server@1.17.2(crossws@0.4.9(srvx@0.11.22))(ws@8.21.1)':
+  '@orpc/server@1.17.3(crossws@0.4.9(srvx@0.11.22))(ws@8.21.1)':
     dependencies:
-      '@orpc/client': 1.17.2
-      '@orpc/contract': 1.17.2
-      '@orpc/interop': 1.17.2
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
-      '@orpc/standard-server-aws-lambda': 1.17.2
-      '@orpc/standard-server-fastify': 1.17.2
-      '@orpc/standard-server-fetch': 1.17.2
-      '@orpc/standard-server-node': 1.17.2
-      '@orpc/standard-server-peer': 1.17.2
+      '@orpc/client': 1.17.3
+      '@orpc/contract': 1.17.3
+      '@orpc/interop': 1.17.3
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
+      '@orpc/standard-server-aws-lambda': 1.17.3
+      '@orpc/standard-server-fastify': 1.17.3
+      '@orpc/standard-server-fetch': 1.17.3
+      '@orpc/standard-server-node': 1.17.3
+      '@orpc/standard-server-peer': 1.17.3
       cookie: 1.1.1
     optionalDependencies:
       crossws: 0.4.9(srvx@0.11.22)
@@ -6255,60 +6255,60 @@ snapshots:
       - '@opentelemetry/api'
       - fastify
 
-  '@orpc/shared@1.17.2':
+  '@orpc/shared@1.17.3':
     dependencies:
       radash: 12.1.1
       type-fest: 5.8.0
 
-  '@orpc/standard-server-aws-lambda@1.17.2':
+  '@orpc/standard-server-aws-lambda@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
-      '@orpc/standard-server-fetch': 1.17.2
-      '@orpc/standard-server-node': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
+      '@orpc/standard-server-fetch': 1.17.3
+      '@orpc/standard-server-node': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/standard-server-fastify@1.17.2':
+  '@orpc/standard-server-fastify@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
-      '@orpc/standard-server-node': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
+      '@orpc/standard-server-node': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/standard-server-fetch@1.17.2':
+  '@orpc/standard-server-fetch@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/standard-server-node@1.17.2':
+  '@orpc/standard-server-node@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
-      '@orpc/standard-server-fetch': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
+      '@orpc/standard-server-fetch': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/standard-server-peer@1.17.2':
+  '@orpc/standard-server-peer@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
-      '@orpc/standard-server': 1.17.2
+      '@orpc/shared': 1.17.3
+      '@orpc/standard-server': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/standard-server@1.17.2':
+  '@orpc/standard-server@1.17.3':
     dependencies:
-      '@orpc/shared': 1.17.2
+      '@orpc/shared': 1.17.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/tanstack-query@1.17.2(@orpc/client@1.17.2)(@tanstack/query-core@5.108.4)':
+  '@orpc/tanstack-query@1.17.3(@orpc/client@1.17.3)(@tanstack/query-core@5.108.4)':
     dependencies:
-      '@orpc/client': 1.17.2
-      '@orpc/shared': 1.17.2
+      '@orpc/client': 1.17.3
+      '@orpc/shared': 1.17.3
       '@tanstack/query-core': 5.108.4
     transitivePeerDependencies:
       - '@opentelemetry/api'
