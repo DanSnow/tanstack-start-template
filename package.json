@@ -14,7 +14,7 @@
     "db:migrate": "drizzle-kit migrate"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
+    "@base-ui/react": "1.10.0",
     "@better-auth-ui/core": "1.7.36",
     "@better-auth-ui/react": "1.7.36",
     "@better-auth/drizzle-adapter": "1.7.30",
