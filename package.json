@@ -81,7 +81,7 @@
     "nitro": "3.0.260610-beta",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint-tsgolint": "7.1.2000",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.16",
