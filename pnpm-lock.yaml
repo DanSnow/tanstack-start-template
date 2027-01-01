@@ -20,10 +20,10 @@ importers:
         version: 1.10.0(@date-fns/tz@1.5.0)(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@better-auth-ui/core':
         specifier: 1.7.36
-        version: 1.7.36(c4ee1eb421ecb71ad0320caebfb7b6b8)
+        version: 1.7.36(06b1305e8322bed59e1ce433d1c404b0)
       '@better-auth-ui/react':
         specifier: 1.7.36
-        version: 1.7.36(6cb00e07980419a3c88e22f98776d7f7)
+        version: 1.7.36(37f2d3cab643f7c5b1e2294f3cab33b7)
       '@better-auth/drizzle-adapter':
         specifier: 1.7.32
         version: 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))
@@ -47,7 +47,7 @@ importers:
         version: 0.13.11(@typescript/typescript6@6.0.2)(zod@4.6.7)
       '@tanstack/react-form':
         specifier: 1.33.6
-        version: 1.33.6(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.33.6(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-pacer':
         specifier: 0.25.0
         version: 0.25.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -68,10 +68,10 @@ importers:
         version: 1.167.4(@tanstack/query-core@5.108.9)(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tanstack/router-core@1.173.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start':
         specifier: 1.170.3
-        version: 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+        version: 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       better-auth:
         specifier: 1.7.32
-        version: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+        version: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       class-variance-authority:
         specifier: 0.7.1
         version: 0.7.1
@@ -153,10 +153,10 @@ importers:
         version: 2.6.10
       '@tailwindcss/vite':
         specifier: 4.3.5
-        version: 4.3.5(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+        version: 4.3.5(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/devtools-vite':
         specifier: 0.8.8
-        version: 0.8.8(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+        version: 0.8.8(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/react-devtools':
         specifier: 0.10.17
         version: 0.10.17(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(csstype@3.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -180,7 +180,7 @@ importers:
         version: typescript@7.1.2
       '@vitejs/plugin-react':
         specifier: 6.4.0
-        version: 6.4.0(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+        version: 6.4.0(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@vitest/coverage-v8':
         specifier: 4.1.12
         version: 4.1.12(vitest@4.1.12)
@@ -189,7 +189,7 @@ importers:
         version: 4.1.12(vitest@4.1.12)
       auth:
         specifier: 1.7.32
-        version: 1.7.32(@better-fetch/fetch@1.3.3)(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(better-call@1.4.6(zod@4.6.7))(chokidar@5.0.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(magicast@0.5.3)(nanostores@1.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(supports-color@7.2.0)(vitest@4.1.12)
+        version: 1.7.32(@better-fetch/fetch@1.3.3)(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(better-call@1.4.6(zod@4.6.7))(chokidar@5.0.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(magicast@0.5.3)(nanostores@1.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(supports-color@7.2.0)(vitest@4.1.12)
       drizzle-kit:
         specifier: 1.0.0-rc.5-ab785fc
         version: 1.0.0-rc.5-ab785fc
@@ -221,17 +221,17 @@ importers:
         specifier: 4.3.5
         version: 4.3.5
       tsx:
-        specifier: 4.23.16
-        version: 4.23.16
+        specifier: 4.23.18
+        version: 4.23.18
       typescript:
         specifier: npm:@typescript/typescript6@6.0.2
         version: '@typescript/typescript6@6.0.2'
       vite:
         specifier: 8.4.6
-        version: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+        version: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
       vitest:
         specifier: 4.1.12
-        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       zx:
         specifier: 8.8.5
         version: 8.8.5
@@ -4665,8 +4665,8 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
-  tsx@4.23.16:
-    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
+  tsx@4.23.18:
+    resolution: {integrity: sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -5307,46 +5307,46 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@better-auth-ui/core@1.7.36(c4ee1eb421ecb71ad0320caebfb7b6b8)':
+  '@better-auth-ui/core@1.7.36(06b1305e8322bed59e1ce433d1c404b0)':
     dependencies:
-      '@better-auth/agent-auth': 0.6.2(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))
+      '@better-auth/agent-auth': 0.6.2(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))
       '@mikkelscheike/email-provider-links': 6.0.2
       '@tanstack/query-core': 5.108.9
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       libphonenumber-js: 1.13.16
       uqr: 0.1.3
     optionalDependencies:
-      '@better-auth/api-key': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))
-      '@better-auth/passkey': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)
+      '@better-auth/api-key': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))
+      '@better-auth/passkey': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)
 
-  '@better-auth-ui/react@1.7.36(6cb00e07980419a3c88e22f98776d7f7)':
+  '@better-auth-ui/react@1.7.36(37f2d3cab643f7c5b1e2294f3cab33b7)':
     dependencies:
-      '@better-auth-ui/core': 1.7.36(c4ee1eb421ecb71ad0320caebfb7b6b8)
-      '@better-auth/api-key': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))
-      '@better-auth/passkey': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)
+      '@better-auth-ui/core': 1.7.36(06b1305e8322bed59e1ce433d1c404b0)
+      '@better-auth/api-key': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))
+      '@better-auth/passkey': 1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)
       '@tanstack/query-core': 5.108.9
       '@tanstack/react-query': 5.108.9(@types/react@19.3.4)(react@19.3.1)
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       cn: 0.5.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tailwindcss: 4.3.5
       zod: 4.6.7
 
-  '@better-auth/agent-auth@0.6.2(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))':
+  '@better-auth/agent-auth@0.6.2(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1)
       '@simplewebauthn/server': 13.3.2
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       better-call: 1.3.2(zod@4.6.7)
       jose: 6.2.4
       zod: 4.6.7
 
-  '@better-auth/api-key@1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))':
+  '@better-auth/api-key@1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1)
       '@better-auth/utils': 0.5.3
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       better-call: 1.4.6(zod@4.6.7)
       zod: 4.6.7
 
@@ -5385,14 +5385,14 @@ snapshots:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1)
       '@better-auth/utils': 0.5.3
 
-  '@better-auth/passkey@1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)':
+  '@better-auth/passkey@1.7.20(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12))(better-call@1.4.6(zod@4.6.7))(nanostores@1.4.1)':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1)
       '@better-auth/utils': 0.5.3
       '@better-fetch/fetch': 1.3.3
       '@simplewebauthn/browser': 13.3.0
       '@simplewebauthn/server': 13.3.2
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       better-call: 1.4.6(zod@4.6.7)
       nanostores: 1.4.1
       zod: 4.6.7
@@ -5482,7 +5482,7 @@ snapshots:
   '@effect/vitest@0.30.1(effect@3.22.6)(vitest@4.1.12)':
     dependencies:
       effect: 3.22.6
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
 
   '@emnapi/core@1.11.1':
     dependencies:
@@ -6609,12 +6609,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
 
   '@tanstack/devtools-bundler-core@0.1.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)':
     dependencies:
@@ -6646,13 +6646,13 @@ snapshots:
 
   '@tanstack/devtools-event-client@0.5.1': {}
 
-  '@tanstack/devtools-vite@0.8.8(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tanstack/devtools-vite@0.8.8(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@tanstack/devtools-bundler-core': 0.1.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
       '@tanstack/devtools-client': 0.0.8
       '@tanstack/devtools-event-bus': 0.4.3
       chalk: 5.6.2
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -6717,13 +6717,13 @@ snapshots:
       - csstype
       - utf-8-validate
 
-  '@tanstack/react-form@1.33.6(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-form@1.33.6(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/form-core': 1.33.6
       '@tanstack/react-store': 0.11.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
-      '@tanstack/react-start': 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/react-start': 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
     transitivePeerDependencies:
       - react-dom
 
@@ -6787,14 +6787,14 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/react-start-rsc@0.1.72(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tanstack/react-start-rsc@0.1.72(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@tanstack/react-router': 1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-core': 1.173.1
       '@tanstack/router-utils': 1.163.1(supports-color@7.2.0)
       '@tanstack/start-client-core': 1.170.42
       '@tanstack/start-fn-stubs': 1.162.1
-      '@tanstack/start-plugin-core': 1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/start-plugin-core': 1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/start-storage-context': 1.167.44
       pathe: 2.0.3
       react: 19.3.1
@@ -6820,21 +6820,21 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@tanstack/react-router': 1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start-client': 1.168.48(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/react-start-rsc': 0.1.72(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/react-start-rsc': 0.1.72(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/react-start-server': 1.167.55(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-utils': 1.163.1(supports-color@7.2.0)
       '@tanstack/start-client-core': 1.170.42
-      '@tanstack/start-plugin-core': 1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/start-plugin-core': 1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/start-server-core': 1.170.1
       pathe: 2.0.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -6882,7 +6882,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.170.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tanstack/router-plugin@1.170.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/template': 7.29.7
@@ -6891,11 +6891,11 @@ snapshots:
       '@tanstack/router-generator': 1.169.3(supports-color@7.2.0)
       '@tanstack/router-utils': 1.163.1(supports-color@7.2.0)
       chokidar: 5.0.0
-      unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       zod: 4.6.7
     optionalDependencies:
       '@tanstack/react-router': 1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -6938,7 +6938,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.1': {}
 
-  '@tanstack/start-plugin-core@1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@tanstack/start-plugin-core@1.173.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.7(supports-color@7.2.0)
@@ -6946,7 +6946,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@tanstack/router-core': 1.173.1
       '@tanstack/router-generator': 1.169.3(supports-color@7.2.0)
-      '@tanstack/router-plugin': 1.170.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/router-plugin': 1.170.3(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@tanstack/router-utils': 1.163.1(supports-color@7.2.0)
       '@tanstack/start-server-core': 1.170.1
       exsolve: 1.2.0
@@ -6958,11 +6958,11 @@ snapshots:
       srvx: 1.0.11
       tinyglobby: 0.2.17
       ufo: 1.6.4
-      vitefu: 1.1.3(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      vitefu: 1.1.3(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       xmlbuilder2: 4.0.3
       zod: 4.6.7
     optionalDependencies:
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -7145,10 +7145,10 @@ snapshots:
     dependencies:
       '@typescript/old': typescript@6.0.3
 
-  '@vitejs/plugin-react@6.4.0(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@vitejs/plugin-react@6.4.0(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
 
   '@vitest/coverage-v8@4.1.12(vitest@4.1.12)':
     dependencies:
@@ -7162,7 +7162,7 @@ snapshots:
       obug: 2.1.3
       std-env: 4.2.0
       tinyrainbow: 3.1.0
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
 
   '@vitest/expect@4.1.12':
     dependencies:
@@ -7173,14 +7173,14 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2)
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -7209,7 +7209,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.0
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
 
   '@vitest/utils@4.1.12':
     dependencies:
@@ -7270,7 +7270,7 @@ snapshots:
 
   atomically@1.7.0: {}
 
-  auth@1.7.32(@better-fetch/fetch@1.3.3)(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(better-call@1.4.6(zod@4.6.7))(chokidar@5.0.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(magicast@0.5.3)(nanostores@1.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(supports-color@7.2.0)(vitest@4.1.12):
+  auth@1.7.32(@better-fetch/fetch@1.3.3)(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(better-call@1.4.6(zod@4.6.7))(chokidar@5.0.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(magicast@0.5.3)(nanostores@1.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(supports-color@7.2.0)(vitest@4.1.12):
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/preset-react': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))(supports-color@7.2.0)
@@ -7280,7 +7280,7 @@ snapshots:
       '@better-auth/utils': 0.5.3
       '@clack/prompts': 1.7.0
       '@mrleebo/prisma-ast': 0.16.0
-      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
+      better-auth: 1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12)
       c12: 4.0.0-beta.5(chokidar@5.0.0)(dotenv@17.4.2)(jiti@2.7.0)(magicast@0.5.3)
       chalk: 5.6.2
       commander: 15.0.0
@@ -7339,7 +7339,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.4: {}
 
-  better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12):
+  better-auth@1.7.32(@tanstack/react-start@1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(@types/react@19.3.4)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(vitest@4.1.12):
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1)
       '@better-auth/drizzle-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.2.4)(kysely@0.29.4)(nanostores@1.4.1))(@better-auth/utils@0.5.3)(drizzle-orm@1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7))
@@ -7359,14 +7359,14 @@ snapshots:
       nanostores: 1.4.1
       zod: 4.6.7
     optionalDependencies:
-      '@tanstack/react-start': 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@tanstack/react-start': 1.170.3(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@7.2.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@types/react': 19.3.4
       drizzle-kit: 1.0.0-rc.5-ab785fc
       drizzle-orm: 1.0.0-rc.5-ab785fc(@libsql/client@0.18.0)(effect@3.22.6)(zod@4.6.7)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       solid-js: 1.9.21
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
@@ -8960,7 +8960,7 @@ snapshots:
 
   tslib@2.8.1: {}
 
-  tsx@4.23.16:
+  tsx@4.23.18:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
@@ -9016,7 +9016,7 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)):
+  unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.0.1
@@ -9025,7 +9025,7 @@ snapshots:
     optionalDependencies:
       esbuild: 0.28.2
       rolldown: 1.6.0
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
 
   until-async@3.0.2: {}
 
@@ -9089,7 +9089,7 @@ snapshots:
 
   validate-npm-package-name@7.0.2: {}
 
-  vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16):
+  vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -9102,16 +9102,16 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      tsx: 4.23.16
+      tsx: 4.23.18
 
-  vitefu@1.1.3(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)):
+  vitefu@1.1.3(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)):
     optionalDependencies:
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
 
-  vitest@4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)):
+  vitest@4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@20.14.6)(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@24.19.5)(@typescript/typescript6@6.0.2))(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -9128,7 +9128,7 @@ snapshots:
       tinyexec: 1.2.4
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.0
-      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
+      vite: 8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.19.5
