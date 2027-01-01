@@ -4,6 +4,10 @@
 FROM node:24.24.0 AS base
 WORKDIR /app
 
+# moonrepo was renamed to titon and ghcr.io/moonrepo is gone.
+# Remove once moon pulls its built-in plugins from titon by default.
+ENV MOON_BUILTIN_REGISTRY_NAMESPACE=titon
+
 # Install moon binary
 RUN curl -fsSL https://moonrepo.dev/install/moon.sh | bash
 ENV PATH="/root/.moon/bin:$PATH"
